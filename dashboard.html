@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Paper Summarizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Dashboard</h2>
+        <p>Welcome! Upload a research paper to get a summary.</p>
+        <form id="uploadForm">
+            <input type="file" id="fileInput" accept=".pdf,.txt" required>
+            <button type="submit" class="btn">Upload & Summarize</button>
+        </form>
+        <div id="summary" style="margin-top: 20px; display: none;">
+            <h3>Summary:</h3>
+            <p id="summaryText">Placeholder: AI summary will appear here (integrate OpenAI API for real summarization).</p>
+        </div>
+        <button id="logout" class="btn" style="background: #ff4444; margin-top: 10px;">Logout</button>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
